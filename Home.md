@@ -1,3 +1,5 @@
+
+
 Welcome to  authors-anotation of his copyrighted book ISBN:978-93 -83271-46-7 entitled "Downloading the Secrets of Nature from Akasa, the Quantum Vacuum Field" Relevant details on it are  placed at the end 0f this writeup
 
 THIS AWARD WINNER deals with how our Rishis,Siddhars,Yogis and Sanathanists milked the Kamadhenu of Akasa to promote healthy,blissfull global harmony, aided by Yoga / Gayatri Mantra’s　　 Collective　 Evolution and　　 by establishing Resonant Receptivity –TAPAS--with Akasa, the ad infinitum know-how bank and well-wisher of the universes- The Rishis perfected this art and have handed over several  scientific findings and pathways, FEW ILLUSTRATED BELOW AND MUCH MORE IN THE BOOK - for ensuring the vedic aim of SERVE JANAHA and LOKA SAASTHAHA SuKHINIO BHAVANTU
@@ -175,6 +177,5 @@ As we have seen, when everything is Brahman, logically one’s physical body is 
  The lesson we should learn:
 See, treat and love nature and EVERY ONE AND EVERY THING as Brahman which alone will ensure Yoga, GM. Vedas, Akasa and your own Consciousness based scriptures to yield their unlimited resources for greater peace, prosperity and global harmony. These are in line, not merely with the convictions of our scriptures but now   also seem to be  in line with the convictions of  our global leaders too. .The  Akasa will be everyone’s KAMADHENU-
 AUM THAT SAT- Brahman is truth 
-
 
 
