@@ -2,7 +2,7 @@
 
 Welcome to  authors-anotation of his copyrighted book ISBN:978-93 -83271-46-7 entitled "Downloading the Secrets of Nature from Akasa, the Quantum Vacuum Field" Relevant details on it are  placed at the end 0f this writeup
 
-THIS AWARD WINNER deals with how our Rishis,Siddhars,Yogis and Sanathanists milked the Kamadhenu of Akasa to promote healthy,blissfull global harmony, aided by Yoga / Gayatri Mantra’s　　 Collective　 Evolution and　　 by establishing Resonant Receptivity –TAPAS--with Akasa, the ad infinitum know-how bank and well-wisher of the universes- The Rishis perfected this art and have handed over several  scientific findings and pathways, FEW ILLUSTRATED BELOW AND MUCH MORE IN THE BOOK - for ensuring the vedic aim of SERVE JANAHA and LOKA SAASTHAHA SuKHINIO BHAVANTU
+THIS AWARD WINNER deals with how our Rishis,Siddhars,Yogis and Sanathanists milked the Kamadhenu of Akasa to promote healthy,blissfull global harmony, aided by Yoga / Gayatri Mantra’s　　 Collective　 Evolution and　　 by establishing Resonant Receptivity –TAPAS--with   the ad infinitum know-how bank and well-wisher of the universes- The Rishis perfected this art and have handed over several  scientific findings and pathways, FEW ILLUSTRATED BELOW AND MUCH MORE IN THE BOOK - for ensuring the vedic aim of SERVE JANAHA and LOKA SAASTHAHA SuKHINIO BHAVANTU
 
 Under the title "INTERNATIONAL YOGA DAY (IYD) CELEBRATIONS- ITS RATIONALE"-  it ws first published on June 20th, 2015 to support and promote it as a global effort to profit through Yoga-an initiative by the Prime Minister of India, catalysed by world leaders and intellectuals; 
 
